@@ -1,0 +1,13 @@
+{
+  "name": "itmo-express-pr6",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "body-parser": "^2.3.0"
+  }
+}
